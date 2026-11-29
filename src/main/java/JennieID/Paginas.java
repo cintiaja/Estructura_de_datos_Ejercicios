@@ -1,19 +1,39 @@
 package JennieID;
 
-import java.util.Stack;
+class Pila2{
+    String[] palabras = new String[4];
+    int tope = -1;
+
+    public void push (String palabra){
+        if(tope < palabras.length -1){
+            tope++;
+            palabras[tope] = palabra;
+        }
+    }
+    public String pop() {
+        String palabra = palabras[tope];
+        tope--;
+        return palabra;
+    }
+
+    public String peek() {
+        return palabras[tope];
+    }
+}
 
 public class Paginas {
     public static void main(String[]args){
-        Stack<String> paginas = new Stack<>();
 
-        paginas.push("Inicio");
-        paginas.push("Google");
-        paginas.push("YouTube");
+        Pila2 pila = new Pila2();
 
-        paginas.pop();
-        System.out.println(paginas.peek());
+        pila.push("Inicio");
+        pila.push("Google");
+        pila.push("YouTube");
 
-        paginas.pop();
-        System.out.println(paginas.peek());
+        pila.pop();
+        System.out.println(pila.peek());
+
+        pila.pop();
+        System.out.println(pila.peek());
     }
 }
