@@ -33,8 +33,7 @@ class ListaEnlazada2 {
 
         while (recorredor != null) {
             System.out.print(recorredor.dato);
-            if (recorredor.siguente != null) {
-            }
+            System.out.println(" ");
             recorredor = recorredor.siguente;
         }
         System.out.println();
